@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MERIDIAN — the connective layer for autonomous systems</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050a0c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%2334e0d0' stroke-width='1.5'/%3E%3Cpath d='M16 4v6M16 22v6M4 16h6M22 16h6' stroke='%2334e0d0' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <div class="boot-mark mono">MERIDIAN</div>
+      <div class="boot-line"><span class="boot-bar" id="bootBar"></span></div>
+      <div class="boot-status mono" id="bootStatus">LOADING — 0%</div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <span class="wordmark mono">◈ MERIDIAN</span>
+    <a class="topbar-cta mono" href="#cta">Request access</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="pin" id="hero" data-seq="hero">
+      <div class="pin-stage">
+        <canvas class="pin-canvas"></canvas>
+        <div class="pin-veil"></div>
+        <div class="hero-copy">
+          <p class="eyebrow mono">THE CONNECTIVE LAYER</p>
+          <h1>Every system you run,<br>speaking one language.</h1>
+          <p class="hero-sub">Meridian is the mesh that lets autonomous services discover, trust, and route to each other — with zero glue code.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto reveal" id="about">
+      <p>Modern infrastructure isn't a stack anymore. It's a <em>constellation</em> — hundreds of services, agents, and jobs firing in the dark. Meridian is the light between them.</p>
+    </section>
+
+    <!-- ORCHESTRATION (steps light up on scrub) -->
+    <section class="pin pin-tall" id="orchestration" data-seq="orchestration">
+      <div class="pin-stage">
+        <canvas class="pin-canvas"></canvas>
+        <div class="pin-veil pin-veil-left"></div>
+        <div class="steps">
+          <p class="steps-kicker mono">— 01 / THE LOOP</p>
+          <div class="step" data-step="0">
+            <div class="step-num mono">01</div>
+            <h3>Discover</h3>
+            <p>Services announce themselves to the mesh the moment they boot. No registry to hand-edit.</p>
+          </div>
+          <div class="step" data-step="1">
+            <div class="step-num mono">02</div>
+            <h3>Route</h3>
+            <p>Calls find the healthiest path automatically — across regions, clouds, and failures.</p>
+          </div>
+          <div class="step" data-step="2">
+            <div class="step-num mono">03</div>
+            <h3>Observe</h3>
+            <p>Every hop is traced and signed, so you can replay any decision the system ever made.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCALE (stats count up) -->
+    <section class="pin" id="scale" data-seq="scale">
+      <div class="pin-stage">
+        <canvas class="pin-canvas"></canvas>
+        <div class="pin-veil pin-veil-bottom"></div>
+        <div class="stats reveal">
+          <div class="stat"><div class="stat-n mono" data-count="99.99" data-suffix="%">0</div><div class="stat-l mono">MESH UPTIME</div></div>
+          <div class="stat"><div class="stat-n mono" data-count="7" data-prefix="&lt;" data-suffix="ms">0</div><div class="stat-l mono">ROUTING OVERHEAD</div></div>
+          <div class="stat"><div class="stat-n mono" data-count="128" data-suffix="k">0</div><div class="stat-l mono">SERVICES PER REGION</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="deploy reveal" id="cta">
+      <p class="eyebrow mono">— DEPLOY</p>
+      <h2>Point it at your cluster.<br>Watch the constellation appear.</h2>
+      <a class="btn" href="#">Request access</a>
+      <p class="foot mono">MERIDIAN · a scroll-cinematic proof built by the cinematic-site skill</p>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

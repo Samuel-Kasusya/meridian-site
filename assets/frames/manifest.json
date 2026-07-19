@@ -1,0 +1,16 @@
+{
+  "sequences": {
+    "hero": {
+      "path": "assets/frames/hero/",
+      "count": 144
+    },
+    "orchestration": {
+      "path": "assets/frames/orchestration/",
+      "count": 168
+    },
+    "scale": {
+      "path": "assets/frames/scale/",
+      "count": 168
+    }
+  }
+}
